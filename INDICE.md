@@ -10,6 +10,10 @@
 - `pdf/` — PDF compilado
 - `assets/` — GIF
 
+## Parciales
+
+- [Resolución de parciales DSSD (2025, 2023 y modelo)](material/parciales/Resolucion_Parciales_DSSD_2025-2023_Modelo.pdf)
+
 ## Correlativas
 
 - `SI301` — Programación Concurrente — [3er · Concurrente](https://github.com/Kelisei/3er-anio-unlp/blob/main/Semestre2/Concurrente/INDICE.md)

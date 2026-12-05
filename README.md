@@ -53,6 +53,10 @@ Es la versión compilada de los 15 archivos Markdown. Si el PDF y los `.md` disc
 | 14 | Apéndice B: glosario de siglas | [14_apendiceB_glosario_siglas.md](resumenes/14_apendiceB_glosario_siglas.md) |
 | 15 | Apéndice C: registro de contradicciones | [15_apendiceC_contradicciones.md](resumenes/15_apendiceC_contradicciones.md) |
 
+## Parciales
+
+📄 **[Resolución de parciales DSSD (2025, 2023 y modelo)](material/parciales/Resolucion_Parciales_DSSD_2025-2023_Modelo.pdf)**
+
 ## Cómo estudiar esto
 
 1. Empezá por el **Tema 1**: tiene el mapa completo y el orden de lectura.
@@ -69,6 +73,9 @@ DSSD/
 │   └── this-is-fine.gif
 ├── pdf/
 │   └── Resumen_Cavernicola_Sist_Distribuidos.pdf
+├── material/
+│   └── parciales/
+│       └── Resolucion_Parciales_DSSD_2025-2023_Modelo.pdf
 └── resumenes/
     ├── 01_tema01_evolucion_sd.md
     ├── ...
