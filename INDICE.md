@@ -12,9 +12,9 @@
 
 ## Correlativas
 
-- `SI301` — Programación Concurrente — [3er · Concurrente](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre2/Concurrente)
+- `SI301` — Programación Concurrente — [3er · Concurrente](https://github.com/Kelisei/3er-anio-unlp/blob/main/Semestre2/Concurrente/INDICE.md)
 - `S0303` — Bases de Datos 1 — [BD1](https://github.com/Kelisei/BD1/blob/main/INDICE.md)
-- `SI304` — Redes y Comunicaciones — [3er · Redes](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre2/Redes)
+- `SI304` — Redes y Comunicaciones — [3er · Redes](https://github.com/Kelisei/3er-anio-unlp/blob/main/Semestre2/Redes/INDICE.md)
 
 ## Es correlativa de
 
