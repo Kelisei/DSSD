@@ -1,3 +1,8 @@
+<!-- plan-2021 -->
+> 📚 **Plan 2021 · Lic. en Sistemas** · `S0408` · 4.º año · 8.º semestre
+> [Índice del repo](INDICE.md) · [Índice central](https://github.com/Kelisei/facultad#plan-2021)
+<!-- /plan-2021 -->
+
 <p align="center">
   <img src="assets/this-is-fine.gif" width="460" alt="Todo está bien">
 </p>
